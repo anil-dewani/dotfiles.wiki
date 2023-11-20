@@ -3,12 +3,12 @@ Welcome to the dotfiles wiki!
 This wiki will be used to document all the configurations and essential dotfiles, along with auto-installation procedures to integrate dotfiles into new/existing macOS machines.
 
 Configuration Docs:
-* Neovim
-* sketchybar
-* tmux
-* yabai
-* skhd
-* zshrc
+* [Neovim](https://github.com/anil-dewani/dotfiles/wiki/Neovim-Configuration-Docs)
+* [sketchybar](https://github.com/anil-dewani/dotfiles/wiki/Sketchybar-Configuration-Docs)
+* [tmux](https://github.com/anil-dewani/dotfiles/wiki/Tmux-Configuration-Docs)
+* [yabai](https://github.com/anil-dewani/dotfiles/wiki/Yabai-Configuration-Docs)
+* [skhd](https://github.com/anil-dewani/dotfiles/wiki/skhd-Configuration-Docs)
+* [zshrc](https://github.com/anil-dewani/dotfiles/wiki/zshrc-Configuration-Docs)
 
 Installation Script:
 
