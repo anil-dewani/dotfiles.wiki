@@ -1,1 +1,6 @@
-to be continued
+tmux basic conf
+
+plugins:
+-
+-
+-
