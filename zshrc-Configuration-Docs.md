@@ -1,1 +1,10 @@
-to be written
+zsh basic config
+
+plugins
+-
+-
+
+list of alias:
+-
+-
+-
