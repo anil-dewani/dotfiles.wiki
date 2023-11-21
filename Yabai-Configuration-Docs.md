@@ -1,1 +1,3 @@
-to be continued
+yabai conf details
+
+create spaces.sh file explanation
