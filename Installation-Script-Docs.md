@@ -1,3 +1,13 @@
+### ⚙️ To install the script
+
+Open your favorite terminal app and paste the following to initiate installation script
+
+```zsh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/anil-dewani/dotfiles/main/install.sh)"
+```
+
+Caution: The above script can significantly change your system, so execute it after fully understanding what it actually does.
+
 The installation script is an bash script which will automate the process to install all the required dependencies and then super-impose all the personalized configuration files over to the respective dotfile and .config folders for the current user.
 
 Below is the breakdown of the what the script actually does:
@@ -22,12 +32,3 @@ Below is the breakdown of the what the script actually does:
 - Prompts to restart the system
 
 
-### ⚙️ To install the script
-
-Open your favorite terminal app and paste the following to initiate installation script
-
-```zsh
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/anil-dewani/dotfiles/main/install.sh)"
-```
-
-Caution: The above script can significantly change your system, so execute it after fully understanding what it actually does.
