@@ -5,7 +5,4 @@ skhd is tightly integrated with [yabai](https://github.com/koekeishiya/yabai) - 
 Following are all the hotkey shortcuts managed by skhd, most of it are used to send yabai commands
 Source file: ↗ [skhdrc](https://github.com/anil-dewani/dotfiles/blob/main/skhd/skhdrc)
 
-| Shortcut Key         | Action |
-|:-------------|:-----:|
-| z | something |
-| x| something2 |
+Keymaps: ↗[list of all keymaps](https://github.com/anil-dewani/dotfiles/wiki/Keymaps)
