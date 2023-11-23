@@ -1,58 +1,62 @@
+# Window Manager keybindings
+
 Keymapping to operate the [yabai](https://github.com/koekeishiya/yabai) tilling window manager via [skhd](https://github.com/koekeishiya/skhd)
 
 | Shortcut Key         | Action |
 |:-------------|:-----:|
-| lalt - 1 | something |
-| lalt - 2 | something2 |
-| lalt - 3 | something2 |
-| lalt - 4 | something2 |
-| lalt - j | something2 |
-| lalt - k | something2 |
-| lalt - l | something2 |
-| lalt - ; | something2 |
-| lalt - h | something2 |
-| lalt - 0x27 | something2 |
-| lalt - space | something2 |
-| shift + lalt - f | something2 |
-| lalt - f | something2 |
-| shift + lalt - j | something2 |
-| shift + lalt - k | something2 |
-| shift + lalt - l | something2 |
-| shift + lalt - ; | something2 |
-| shift + lalt - s | something2 |
-| shift + lalt - 1 | something2 |
-| shift + lalt - 2 | something2 |
-| shift + lalt - 3 | something2 |
-| shift + lalt - 4 | something2 |
-| shift + lalt - p | something |
-| shift + lalt - n | something |
-| shift + lalt - x | something |
-| shift + lalt - y | something |
-| shift + ctrl - j | something |
-| shift + ctrl - k | something |
-| shift + ctrl - l | something |
-| shift + ctrl - ; | something |
-| shift + ctrl - n | something |
-| shift + ctrl - p | something |
-| ctrl + lalt - j | something |
-| ctrl + lalt - k | something |
-| ctrl + lalt - l | something |
-| ctrl + lalt - ; | something |
-| ctrl + lalt - e | something |
-| ctrl + lalt - g | something |
-| ctrl + lalt - b | something |
-| shift + ctrl + lalt - b | something |
-| shift + ctrl + lalt - j | something |
-| shift + ctrl + lalt - k | something |
-| shift + ctrl + lalt - l | something |
-| shift + ctrl + lalt - ; | something |
-| shift + ctrl + lalt - s | something |
-| lalt - t | something |
-| lalt - s | something |
-| lalt - v | something |
-| shift + lalt - space | something |
-| shift + lalt - r | something |
+| lalt - 1 | Navigate to Desktop #1 |
+| lalt - 2 | Navigate to Desktop #2  |
+| lalt - 3 | Navigate to Desktop #3  |
+| lalt - 4 | Navigate to Desktop #4 |
+| lalt - j | Window Navigation (through display borders) |
+| lalt - k | Window Navigation (through display borders) |
+| lalt - l | Window Navigation (through display borders) |
+| lalt - ; | Window Navigation (through display borders) |
+| lalt - h | Extended Window Navigation |
+| lalt - ' | Extended Window Navigation |
+| lalt - space | Float / Unfloat window |
+| shift + lalt - f | Make window zoom to fullscreen |
+| lalt - f | Make window zoom to parent node |
+| shift + lalt - j | Moving windows in spaces |
+| shift + lalt - k | Moving windows in spaces |
+| shift + lalt - l | Moving windows in spaces |
+| shift + lalt - ; | Moving windows in spaces |
+| shift + lalt - s | Toggle split orientation of the selected windows node |
+| shift + lalt - 1 | Moving windows between spaces |
+| shift + lalt - 2 | Moving windows between spaces |
+| shift + lalt - 3 | Moving windows between spaces |
+| shift + lalt - 4 | Moving windows between spaces |
+| shift + lalt - p | Moving windows between spaces (prev) |
+| shift + lalt - n | Moving windows between spaces (next) |
+| shift + lalt - x | Mirror Space on X and Y Axis |
+| shift + lalt - y | Mirror Space on X and Y Axis |
+| shift + ctrl - j | Add the active window to the window or stack to the {direction}: shift + ctrl - {j, k, l, ö} |
+| shift + ctrl - k | Add the active window to the window or stack to the {direction}: shift + ctrl - {j, k, l, ö} |
+| shift + ctrl - l | Add the active window to the window or stack to the {direction}: shift + ctrl - {j, k, l, ö} |
+| shift + ctrl - ; | Add the active window to the window or stack to the {direction}: shift + ctrl - {j, k, l, ö} |
+| shift + ctrl - n | Stack Navigation |
+| shift + ctrl - p | Stack Navigation |
+| ctrl + lalt - j | Resize windows |
+| ctrl + lalt - k | Resize windows |
+| ctrl + lalt - l | Resize windows |
+| ctrl + lalt - ; | Resize windows |
+| ctrl + lalt - e | Equalize size of windows |
+| ctrl + lalt - g | Enable / Disable gaps in current workspace |
+| ctrl + lalt - b | Enable / Disable gaps in current workspace |
+| shift + ctrl + lalt - b | Enable / Disable gaps in current workspace |
+| shift + ctrl + lalt - j | Set insertion point for focused container |
+| shift + ctrl + lalt - k | Set insertion point for focused container |
+| shift + ctrl + lalt - l | Set insertion point for focused container |
+| shift + ctrl + lalt - ; | Set insertion point for focused container |
+| shift + ctrl + lalt - s | Set insertion point for focused container |
+| lalt - t | Open new Alacritty window |
+| lalt - s | New window in horizontal splits |
+| lalt - v | New window in vertical splits |
+| shift + lalt - space | toggle sketchybar |
+| shift + lalt - r | reload sketchybar |
 
+
+# Neovim keybindings
 
 **LazyVim** uses [which-key.nvim](https://github.com/folke/which-key.nvim) to help you remember your
 keymaps. Just press any key like `<space>` and you'll see a popup with all
