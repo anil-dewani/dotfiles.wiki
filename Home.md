@@ -9,8 +9,8 @@ Configuration Docs:
 * ↗ [sketchybar Configuration Explained](https://github.com/anil-dewani/dotfiles/wiki/Sketchybar-Configuration-Docs)
 * ↗ [tmux Configuration Explained](https://github.com/anil-dewani/dotfiles/wiki/Tmux-Configuration-Docs)
 * ↗ [yabai Configuration Explained](https://github.com/anil-dewani/dotfiles/wiki/Yabai-Configuration-Docs)
-* ↗ [skhd Configuration Explained](https://github.com/anil-dewani/dotfiles/wiki/skhd-Configuration-Docs)
-* ↗ [zshrc Configuration Explained](https://github.com/anil-dewani/dotfiles/wiki/zshrc-Configuration-Docs)
+* ↗ [skhd Configuration Explained](https://github.com/anil-dewani/dotfiles/wiki/skhd-configuration)
+* ↗ [zshrc Configuration Explained](https://github.com/anil-dewani/dotfiles/wiki/ZSH-Configuration)
 
 Installation Script: 
 
